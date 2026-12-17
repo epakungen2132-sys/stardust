@@ -9,11 +9,11 @@ import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.world.phys.Vec3;
 
 public final class StardustClient implements ClientModInitializer {
-    private static final float BIG_FALL_DISTANCE = 4.0F;
+    private static final double BIG_FALL_DISTANCE = 4.0;
     private static final int LANDING_RING_PARTICLES = 24;
 
     private boolean wasAirborne;
-    private float greatestFallDistance;
+    private double greatestFallDistance;
     private int ticks;
 
     @Override
@@ -26,7 +26,7 @@ public final class StardustClient implements ClientModInitializer {
         ClientLevel level = client.level;
         if (player == null || level == null) {
             wasAirborne = false;
-            greatestFallDistance = 0.0F;
+            greatestFallDistance = 0.0;
             ticks = 0;
             return;
         }
@@ -47,7 +47,7 @@ public final class StardustClient implements ClientModInitializer {
                 spawnLandingRing(level, player);
             }
             wasAirborne = false;
-            greatestFallDistance = 0.0F;
+            greatestFallDistance = 0.0;
         }
     }
 
