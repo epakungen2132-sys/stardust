@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "stardust",
+  "version": "${version}",
+  "name": "Stardust",
+  "description": "Ambient player particle effects: sprint sparkles, landing rings, and sneaking flames.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.stardust.StardustClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.6"
+  }
+}
